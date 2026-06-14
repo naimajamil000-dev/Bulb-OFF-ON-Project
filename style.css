@@ -1,0 +1,59 @@
+#img{
+    height:75vh;
+    border: none;
+    border-radius: 2%;
+
+}
+div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2%;
+}
+#btnOff{
+    width: 15%;
+    height: 45px;
+    padding: 10px , 25px;
+    border-radius: 4%;
+    border: 2px solid  rgb(25, 29, 35) ;
+    background-color: rgb(25, 29, 35) ;
+    color: white;
+    
+}
+#btnOn{
+     width: 15%;
+    height: 45px;
+    padding: 10px , 25px;
+    border-radius: 4%;
+     color: white;
+   background-color: rgb(232, 177, 118) ;
+   border: 1px solid rgb(62, 54, 46);
+margin-left: 35%;
+}
+
+
+@media screen and (max-width:480px) {
+    #btnOn{
+     width: 25%;
+    height: 45px;
+margin-left: 25%;
+}
+#btnOff{
+    width: 25%;
+    height: 45px;
+    
+}
+}
+
+@media screen and (min-width: 480px) and (max-width: 768px) {
+    #btnOn{
+     width: 25%;
+    height: 45px;
+margin-left: 25%;
+}
+#btnOff{
+    width: 25%;
+    height: 45px;
+    
+}
